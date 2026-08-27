@@ -1,1 +1,0 @@
-document.getElementById('card3').remove();
